@@ -6,7 +6,7 @@ export default function Home() {
     <div className="min-h-screen flex items-center justify-center bg-gray-100">
       <div className="w-full max-w-md bg-white rounded-lg shadow-md p-8 text-center">
         <h1 className="text-3xl font-bold text-gray-800">
-          Jhon Vibert Bagaipo
+          Janvibert Bagaipo
         </h1>
 
         <p className="text-gray-500 mt-2">
